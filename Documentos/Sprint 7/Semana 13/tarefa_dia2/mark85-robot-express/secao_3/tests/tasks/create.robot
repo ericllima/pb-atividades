@@ -10,6 +10,7 @@ Test Teardown    Take Screenshot
 
 *** Test Cases ***
 Deve poder cadastar uma nova tarefa
+    [Tags]    critical
     
     ${data}    Get Fixtures    tasks    create
 
