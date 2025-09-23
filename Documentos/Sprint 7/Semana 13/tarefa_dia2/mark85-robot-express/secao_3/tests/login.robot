@@ -18,8 +18,9 @@ Deve poder logar com um usuário pré-cadastrado
     Remove User From Database    ${user}[email]
     Insert User Into Database    ${user}
 
-    Submit login form    ${user}
-    User Should Be Logged In    ${user}[name]
+    Do Login    ${user}
+    #Submit login form    ${user}
+    #User Should Be Logged In    ${user}[name]
 
 Não deve logar com senha inválida
 

@@ -1,5 +1,5 @@
 *** Settings ***
-Documentation    Cenário de tentatiova de cadastro com senha muito curta
+Documentation    Cenário de tentativa de cadastro com senha muito curta
 
 Resource    ../resources/base.resource
 Test Template    Short Password
@@ -19,16 +19,16 @@ Não deve logar senha com de 4 digitos    1234
 
 Não deve logar senha com de 5 digitos    12345
 
-#*** Keywords ***
-#Short password
-#    [Arguments]    ${short_pass}
-#
-#    ${user}    Create Dictionary
-#        ...    name=${EMPTY}
-#        ...    email=${EMPTY}
-#        ...    password=${short_pass}
-#
-#        Go To Signup Page
-#        Submit Signup Form    ${user}
-#
-#       Alert Should Be    Informe uma senha com pelo menos 6 digitos
+*** Keywords ***
+Short password
+    [Arguments]    ${short_pass}
+
+    ${user}    Create Dictionary
+        ...    name=${EMPTY}
+        ...    email=${EMPTY}
+        ...    password=${short_pass}
+
+        Go To Signup Page
+        Submit Signup Form    ${user}
+
+       Alert Should Be    Informe uma senha com pelo menos 6 digitos

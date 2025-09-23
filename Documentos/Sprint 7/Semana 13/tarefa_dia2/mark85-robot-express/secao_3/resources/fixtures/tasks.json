@@ -1,0 +1,57 @@
+{
+  "create": {
+    "user" : {
+      "name": "TestDic",
+      "email": "testdic@email.com",
+      "password": "pwd123"
+    },
+    "task" : {
+      "name": "Criar uma nova branch para a Sprint 7",
+      "tags": ["Semana 13", "Sprint 7", "Nova Branch"]
+    }
+  },
+  "duplicate": {
+    "user" : {
+      "name": "Teste IN",
+      "email": "testein@email.com",
+      "password": "pwd123"
+    },
+    "task" : {
+      "name": "Recrutar novos meta humano",
+      "tags": []
+    }
+  },
+  "tags_limit": {
+    "user" : {
+      "name": "Carlos Villagran",
+      "email": "carlos@email.com",
+      "password": "pwd123"
+    },
+    "task" : {
+      "name": "Estudar Python",
+      "tags": ["QAX", "Python", "Programação", "pip"]
+    }
+  },
+  "done": {
+    "user" : {
+      "name": "Tony Stark",
+      "email": "tony@email.com",
+      "password": "pwd123"
+    },
+    "task" : {
+      "name": "Criar uma nova IA",
+      "tags": ["jarvis", "ultron", "ark"]
+    }
+  },
+  "delete": {
+    "user" : {
+      "name": "Hank Pym",
+      "email": "hank@email.com",
+      "password": "pwd123"
+    },
+    "task" : {
+      "name": "Criar a IA do ultron",
+      "tags": ["ultron", "ia"]
+    }
+  }
+}
